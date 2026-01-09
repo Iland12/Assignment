@@ -1,0 +1,28 @@
+.tabs-container {
+  width: 300px;
+  margin: 2rem auto;
+  text-align: center;
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 2rem;
+  background-color: rgb(180, 240, 240);
+}
+
+.tabs button {
+  padding: 0.5rem 1rem;
+  margin: 0 0.2rem;
+  cursor: pointer;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+  background-color: #f4f4f4;
+}
+
+.tabs button.active {
+  background-color: #3baba5;
+  color: white;
+  border-color: #4caf50;
+}
+
+.tab-content {
+  margin-top: 1rem;
+}

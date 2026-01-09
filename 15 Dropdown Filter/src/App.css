@@ -1,0 +1,38 @@
+.container {
+  width: 300px;
+  margin: 50px auto;
+  font-family: "Arial", sans-serif;
+  border: 1px solid #383737;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: rgb(180, 240, 240);
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.dropdown {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.product-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.product-item {
+  padding: 8px 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.product-item:last-child {
+  border-bottom: none;
+}

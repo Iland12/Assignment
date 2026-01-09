@@ -1,0 +1,19 @@
+1.   Why must hooks be called at the top level?
+
+Ans: React does not get confused. Calling hooks at the top level keeps everything in the right order.
+
+
+
+2.   Why can’t hooks be called inside if or loops?
+
+Ans: Because hooks must run in the same order every time.
+	 If we use them inside if or loops, the order can change and React gets confused.
+
+
+
+3.   What does useState return?
+
+Ans: useState gives two things:
+	 1. initial value (current value) and 
+	 2. updated value 
+

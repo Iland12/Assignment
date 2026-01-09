@@ -1,0 +1,22 @@
+.counter-history-container {
+  width: 250px;
+  margin: 2rem auto;
+  text-align: center;
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 2rem;
+  background-color: rgb(180, 240, 240);
+}
+
+.buttons button {
+  margin: 0.2rem;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  background-color: rgb(109, 196, 196);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.5rem;
+}
